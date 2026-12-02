@@ -1,7 +1,7 @@
 Summary:	Ncurses network traffic and bandwidth monitor
 Name:		nload
 Version:	0.7.4
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Monitoring
 Url:		https://www.roland-riegel.de/nload/index.html?lang=en
